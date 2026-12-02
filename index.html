@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מבזק | חדשות ישראל בזמן אמת</title>
+  <meta name="description" content="כל המבזקים והכתבות מאתרי החדשות המובילים בישראל, במקום אחד.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-top">
+      <a href="./" class="logo" aria-label="מבזק – לעמוד הבית">מבזק<span class="logo-dot">●</span></a>
+      <div class="header-meta">
+        <span id="today"></span>
+        <span id="updated" class="updated"></span>
+      </div>
+      <form class="search" id="search-form" role="search">
+        <input type="search" id="search-text" placeholder="חיפוש כתבות..." aria-label="חיפוש כתבות">
+        <button type="submit" aria-label="חיפוש">🔍</button>
+      </form>
+    </div>
+    <nav class="container cats" id="cats" aria-label="קטגוריות"></nav>
+  </header>
+
+  <div class="ticker" aria-label="מבזקים אחרונים">
+    <span class="ticker-label">מבזקים</span>
+    <div class="ticker-track"><div class="ticker-items" id="ticker"></div></div>
+  </div>
+
+  <main class="container">
+    <div class="sources" id="sources" aria-label="סינון לפי אתר"></div>
+    <section id="hero" class="hero"></section>
+    <section id="grid" class="grid"></section>
+    <p id="status" class="status" role="status"></p>
+    <button id="more" class="more" hidden>עוד כתבות</button>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      הכתבות שייכות לאתרים שפרסמו אותן ונפתחות באתר המקורי. מקורות: ynet, מעריב, וואלה, ישראל היום.
+    </div>
+  </footer>
+
+  <template id="card-tpl">
+    <a class="card" target="_blank" rel="noopener">
+      <div class="card-img"><img loading="lazy" alt=""></div>
+      <div class="card-body">
+        <div class="card-meta"><span class="badge"></span><span class="cat"></span></div>
+        <h3 class="card-title"></h3>
+        <p class="card-desc"></p>
+        <time class="card-time"></time>
+      </div>
+    </a>
+  </template>
+</body>
+</html>
