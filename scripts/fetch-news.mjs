@@ -2,18 +2,19 @@
 // רץ ב-Node 18 ומעלה, בלי תלויות חיצוניות.
 import { writeFile, mkdir } from "node:fs/promises";
 
+// הקטגוריות הספציפיות קודם: כשאותה כתבה מופיעה בכמה פידים, נשמרת הקטגוריה הראשונה
 export const FEEDS = [
-  { source: "ynet", category: "חדשות", url: "https://www.ynet.co.il/Integration/StoryRss2.xml" },
   { source: "ynet", category: "ספורט", url: "https://www.ynet.co.il/Integration/StoryRss3.xml" },
   { source: "ynet", category: "כלכלה", url: "https://www.ynet.co.il/Integration/StoryRss6.xml" },
   { source: "ynet", category: "מגזין", url: "https://www.ynet.co.il/Integration/StoryRss545.xml" },
+  { source: "ynet", category: "חדשות", url: "https://www.ynet.co.il/Integration/StoryRss2.xml" },
   { source: "מעריב", category: "חדשות", url: "https://www.maariv.co.il/Rss/RssChadashot" },
   { source: "וואלה", category: "חדשות", url: "https://www.walla.co.il/rss/feed/news/israel" },
   { source: "ישראל היום", category: "חדשות", url: "https://www.israelhayom.co.il/rss.xml" },
 ];
 
 const MAX_ITEMS = 300;
-const MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000; // שלושה ימים
+const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000; // שבוע
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
 
