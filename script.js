@@ -2,7 +2,7 @@
 const DATA_URL = "data/news.json";
 const PAGE_SIZE = 24;
 const REFRESH_MS = 5 * 60 * 1000;
-const CATEGORIES = ["הכל", "חדשות", "כלכלה", "ספורט", "מגזין"];
+const CATEGORIES = ["הכל", "חדשות", "כלכלה", "ספורט"];
 
 const state = { articles: [], category: "הכל", source: "הכל", query: "", shown: PAGE_SIZE };
 const $ = (id) => document.getElementById(id);
