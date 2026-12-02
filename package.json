@@ -1,0 +1,13 @@
+{
+  "name": "hebrew-news",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "אתר חדשות בעברית שמרכז מבזקים מאתרי החדשות בישראל",
+  "scripts": {
+    "fetch": "node scripts/fetch-news.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "npm run fetch && npx --yes serve ."
+  },
+  "engines": { "node": ">=18" }
+}
